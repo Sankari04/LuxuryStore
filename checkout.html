@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - Luxury Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="logo">LuxuryStore</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Back to Home</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container" style="padding: 60px 20px;">
+    <h1 class="section-title">Secure Checkout</h1>
+    
+    <div class="checkout-grid">
+      
+      <!-- Checkout Form -->
+      <div class="checkout-form-container">
+        <form id="checkout-form" class="checkout-form">
+          
+          <h3>Shipping Details</h3>
+          <div class="form-group"><input type="text" placeholder="Full Name" required></div>
+          <div class="form-group"><input type="text" placeholder="Your ID" required></div>
+          <div class="form-group"><textarea placeholder="Full Address" rows="3" required></textarea></div>
+
+          <button type="submit" class="btn btn-primary btn-full" style="margin-top: 20px; font-size: 1.1rem;">Place Order</button>
+        </form>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="order-summary">
+        <h3>Order Summary</h3>
+        <div id="checkout-items" class="checkout-items">
+          <!-- Items injected via JS -->
+        </div>
+        
+        <div class="checkout-totals">
+          <div class="totals-row">
+            <span>Subtotal</span>
+            <span id="checkout-subtotal">₹0</span>
+          </div>
+          <div class="totals-row">
+            <span>Shipping</span>
+            <span>Free</span>
+          </div>
+          <div class="totals-row grand-total">
+            <span>Total</span>
+            <span id="checkout-total">₹0</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <h3>LuxuryStore</h3>
+      <p>Email: support@luxurystore.com | Phone: +91 98765 43210</p>
+      <p class="copyright">© 2026 LuxuryStore. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Notification</div>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

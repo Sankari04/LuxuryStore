@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luxury Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar" id="navbar">
+    <div class="logo">LuxuryStore</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="cart-toggle" id="cart-toggle">
+      🛒 Cart <span id="cart-count" class="badge">0</span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero fade-in">
+    <div class="hero-content">
+      <h1>Premium Fashion & Lifestyle</h1>
+      <p>Discover stylish products with modern elegance.</p>
+      <a href="#products" class="btn btn-primary">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products-section container" id="products">
+    <h2 class="section-title fade-in">Featured Products</h2>
+    <div class="products-container">
+      
+      <!-- Product 1 -->
+      <article class="product-card fade-in" data-id="1" data-name="Wireless Headphones" data-price="2999" data-img="https://images.unsplash.com/photo-1518444065439-e933c06ce9cd?q=80&w=600">
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1518444065439-e933c06ce9cd?q=80&w=600" alt="Headphone" loading="lazy">
+          <span class="category">Electronics</span>
+        </div>
+        <div class="product-info">
+          <h3>Wireless Headphones</h3>
+          <p class="price">₹2,999</p>
+          <p class="description">Premium quality sound with noise cancellation.</p>
+          <div class="extra-details">
+            <p>Bluetooth 5.0, 20hr battery life, lightweight design.</p>
+          </div>
+          <div class="card-actions">
+            <button class="details-btn btn btn-outline">View Details</button>
+            <button class="cart-btn btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card fade-in" data-id="2" data-name="Running Shoes" data-price="3499" data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600">
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600" alt="Shoes" loading="lazy">
+          <span class="category">Clothing</span>
+        </div>
+        <div class="product-info">
+          <h3>Running Shoes</h3>
+          <p class="price">₹3,499</p>
+          <p class="description">Comfortable and stylish sports shoes for daily wear.</p>
+          <div class="extra-details">
+            <p>Breathable material, durable sole, lightweight comfort.</p>
+          </div>
+          <div class="card-actions">
+            <button class="details-btn btn btn-outline">View Details</button>
+            <button class="cart-btn btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card fade-in" data-id="3" data-name="Luxury Watch" data-price="5999" data-img="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=600">
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=600" alt="Watch" loading="lazy">
+          <span class="category">Accessories</span>
+        </div>
+        <div class="product-info">
+          <h3>Luxury Watch</h3>
+          <p class="price">₹5,999</p>
+          <p class="description">Elegant wrist watch with premium metallic finish.</p>
+          <div class="extra-details">
+            <p>Water resistant, stainless steel body, premium strap.</p>
+          </div>
+          <div class="card-actions">
+            <button class="details-btn btn btn-outline">View Details</button>
+            <button class="cart-btn btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product-card fade-in" data-id="4" data-name="Travel Backpack" data-price="1999" data-img="https://images.unsplash.com/photo-1547949003-9792a18a2601?q=80&w=600">
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?q=80&w=600" alt="Backpack" loading="lazy">
+          <span class="category">Accessories</span>
+        </div>
+        <div class="product-info">
+          <h3>Travel Backpack</h3>
+          <p class="price">₹1,999</p>
+          <p class="description">Spacious backpack perfect for travel and office use.</p>
+          <div class="extra-details">
+            <p>Waterproof design, laptop compartment, durable zippers.</p>
+          </div>
+          <div class="card-actions">
+            <button class="details-btn btn btn-outline">View Details</button>
+            <button class="cart-btn btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="product-card fade-in" data-id="5" data-name="Premium Dress" data-price="4599" data-img="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=600">
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=600" alt="Dress" loading="lazy">
+          <span class="category">Clothing</span>
+        </div>
+        <div class="product-info">
+          <h3>Premium Dress</h3>
+          <p class="price">₹4,599</p>
+          <p class="description">Elegant evening wear with a smooth silk finish.</p>
+          <div class="extra-details">
+            <p>100% Silk, Dry clean only, Available in multiple sizes.</p>
+          </div>
+          <div class="card-actions">
+            <button class="details-btn btn btn-outline">View Details</button>
+            <button class="cart-btn btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-section container fade-in" id="contact">
+    <div class="contact-card">
+      <h2 class="section-title">Get in Touch</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <h3>LuxuryStore</h3>
+      <p>Email: support@luxurystore.com | Phone: +91 98765 43210</p>
+      <p class="copyright">© 2026 LuxuryStore. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="close-cart" id="close-cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Items go here -->
+      <p class="empty-cart-msg" style="text-align: center; color: var(--color-text-muted); margin-top: 50px;">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cart-total-price">₹0</span>
+      </div>
+      <button id="go-to-checkout" class="btn btn-primary btn-full">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Notification</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
